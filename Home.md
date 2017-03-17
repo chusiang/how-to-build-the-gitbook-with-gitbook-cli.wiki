@@ -30,16 +30,19 @@ Welcome to the how-to-build-the-gitbook-with-gitbook-cli wiki!
 
 - Enable the plugins of atoc.
 
-
-{
+  ```
+  {
     "plugins": ["atoc"],
     "pluginsConfig": {
-        "atoc": {
-            "addClass": true,
-            "className": "atoc"
+       "atoc": {
+         "addClass": true,
+         "className": "atoc"
         }
     }
-}
+  }
+  ```
+
+  -  [atoc | GitBook Plugins](https://plugins.gitbook.com/plugin/atoc)
 
 - Disable the plugin of sharing link.
 
