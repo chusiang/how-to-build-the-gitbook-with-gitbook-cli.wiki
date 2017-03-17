@@ -28,6 +28,19 @@ Welcome to the how-to-build-the-gitbook-with-gitbook-cli wiki!
   }
   ```
 
+- Enable the plugins of atoc.
+
+
+{
+    "plugins": ["atoc"],
+    "pluginsConfig": {
+        "atoc": {
+            "addClass": true,
+            "className": "atoc"
+        }
+    }
+}
+
 - Disable the plugin of sharing link.
 
   ```
@@ -42,4 +55,3 @@ Welcome to the how-to-build-the-gitbook-with-gitbook-cli wiki!
   ```
 
   -  [gitbook\-plugin\-sharing](https://www.npmjs.com/package/gitbook-plugin-sharing)
-
